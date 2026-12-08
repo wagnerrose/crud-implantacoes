@@ -7,13 +7,14 @@ import (
 
 	"crud-implantacoes/database"
 	"crud-implantacoes/handlers"
+	"crud-implantacoes/imports"
 )
 
 func main() {
 
 	database.Connect()
 
-	err := ImportarExcel(
+	err := imports.ImportarExcel(
 		"uploads/Controle Implantação - Clientes Governo.xlsx",
 	)
 
