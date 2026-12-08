@@ -1,1 +1,29 @@
+<nav>
+<ul class="pagination">
 
+{{ if gt .page 1 }}
+<li class="page-item">
+    <a class="page-link"
+       href="/?page={{sub .page 1}}">
+       Anterior
+    </a>
+</li>
+{{ end }}
+
+<li class="page-item active">
+    <span class="page-link">
+        {{ .page }}
+    </span>
+</li>
+
+{{ if lt .page .totalPages }}
+<li class="page-item">
+    <a class="page-link"
+       href="/?page={{add .page 1}}">
+       Próxima
+    </a>
+</li>
+{{ end }}
+
+</ul>
+</nav>
